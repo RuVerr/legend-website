@@ -423,7 +423,7 @@ export const am = {
         items: [
           { itemName: "Mojito", price: "3500֏" },
           { itemName: "Piña Colada", price: "3500֏" },
-          { itemName: "Pornstar Martini", price: "4000֏" },
+          { itemName: "Pornstar Martini", price: "6900֏" },
           { itemName: "Margarita", price: "3500֏" },
           { itemName: "Tequila Sunrise", price: "3500֏" },
           { itemName: "Aperol Spritz", price: "4500֏" },
